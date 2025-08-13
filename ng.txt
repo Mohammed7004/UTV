@@ -1,0 +1,1 @@
+vless://d41b2e6d-4ca0-4ce4-afb0-288ee7739e68@app.snapchat.com:443?path=%2Fexhxx&security=tls&encryption=none&host=exhxx-962363445311.us-central1.run.app&type=ws&sni=app.snapchat.com#%D9%85%D9%84%D9%81%D8%A7%D8%AA%20%D8%AD%D9%8A%D8%AF%D8%B1%20%D8%B9%D8%A7%D8%AF%D9%84%20%40exhxx
